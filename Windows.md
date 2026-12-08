@@ -23,6 +23,8 @@ Persistence / backdoors · Browser hardening
 | `wordlist_finder.ps1` | Search apps/processes/services/tasks/files for `words.txt` hits |
 | `words.txt` | Wordlist of hacking tools / malware names |
 
+Also: [[cp-harden.ps1|cp-harden-ps1]], the Windows version of the menu/swipe script (practice only).
+
 Run PowerShell scripts as Administrator (Windows PowerShell 5.1). If scripts are blocked:
 `Set-ExecutionPolicy -Scope Process Bypass`. Known issues are listed in
 [artificiale/README.md](https://github.com/NotReallyMeButKinda/cp/blob/main/artificiale/README.md#notes-on-the-existing-scripts-in-windows).

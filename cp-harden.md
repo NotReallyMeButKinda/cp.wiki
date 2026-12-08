@@ -1,6 +1,7 @@
 # cp-harden.sh
 
 A menu-driven practice script for **Debian / Linux Mint** VMs: [artificiale/scripts/cp-harden.sh](https://github.com/NotReallyMeButKinda/cp/blob/main/artificiale/scripts/cp-harden.sh).
+For Windows, see [[cp-harden.ps1|cp-harden-ps1]].
 
 > ⚠️ **Practice only.** The script was made with an AI assistant, so CP19 rule 3010.4 bans it
 > during competition rounds. Use it on practice images to learn what to look for, then do the

@@ -12,6 +12,7 @@
 
 **Scripts**
 - [[cp-harden]]
+- [[cp-harden.ps1|cp-harden-ps1]]
 
 **Repo**
 - [[Contributing]]
