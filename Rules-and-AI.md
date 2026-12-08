@@ -10,8 +10,6 @@ Full Markdown copy: [cp19-rules-book.md](https://github.com/NotReallyMeButKinda/
   AI tool, or use competition material to train or test AI.
 - **During a round:** no AI tool, script or agent on an image, nothing that connects an image to
   an AI service, and no using AI to generate scripts, commands or answers.
-- **Any script made wholly or partly with AI is banned during rounds**, even if it was made
-  beforehand. That includes [[cp-harden]].
 - **Allowed:** *unpaid* AI tools for learning and practice outside rounds, on non-competition images.
 - **Sharing** AI prompts, conversation logs, or AI-generated scripts or materials related to the
   competition with anyone outside the team violates rule 3009 (3010.4.C).
